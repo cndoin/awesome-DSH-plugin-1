@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-agent-map",
+      "url": "https://github.com/guangfengs/dsh-agent-map",
+      "category": "ui-user-experience",
+      "description": {"en": "A live map and flow graph of the running session in the right sidebar, with pulses for every tool call and a feed of what just finished.", "zh-CN": "在右侧边栏把当前会话画成实时地图和流程图，每次工具调用有脉冲，下方是刚发生的事件流。"}
     }
   ]
 }
